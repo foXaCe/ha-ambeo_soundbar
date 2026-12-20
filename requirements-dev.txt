@@ -1,13 +1,13 @@
 # Development dependencies for ha-ambeo-soundbar
 
 # Linting and formatting
-ruff>=0.17.7
+ruff>=0.17.8
 
 # Pre-commit hooks
 pre-commit>=4.7.0
 
 # Type checking
-mypy>=2.4.1
+mypy>=2.5.0
 
 # Security checks
 bandit[toml]>=1.9.4
