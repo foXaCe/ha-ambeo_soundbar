@@ -1,13 +1,13 @@
 # Development dependencies for ha-ambeo-soundbar
 
 # Linting and formatting
-ruff>=0.17.7
+ruff>=0.17.8
 
 # Pre-commit hooks
 pre-commit>=4.7.0
 
 # Type checking
-mypy>=2.4.1
+mypy>=2.5.0
 
 # Security checks
 bandit[toml]>=1.9.4
@@ -27,7 +27,7 @@ pytest>=9.2.0
 pytest-asyncio>=1.5.0
 pytest-cov>=7.1.0
 pytest-homeassistant-custom-component>=0.13.109
-habluetooth<10  # 10.x drops recover_adapter, still patched by the test plugin
+habluetooth<11  # 10.x drops recover_adapter, still patched by the test plugin
 
 # Development tools
 ipython>=9.19.1
